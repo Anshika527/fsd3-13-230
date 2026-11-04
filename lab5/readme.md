@@ -24,3 +24,10 @@
 - it must return html.
 - must be closed at the calling time.
 - it can be used anywhere any times.
+## React Component 
+- ant web app is build by different components.
+- it is special type of js function that must return html contents.
+- it may call user defined html tags.
+- it must be called inside angle <> 
+- must be closed </>
+- the first char must be capital letter
