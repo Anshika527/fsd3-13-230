@@ -1,12 +1,24 @@
-import React from "react";
-
-function Book() {
+function Book(props) {
   return (
-    <div>
-      <h1>{props.name}</h1>
-      <h1>{props.price}</h1>
-      <h1>{props.rating}</h1>
-      <img src={props.image} />
+    <div className="max-w-xs overflow-hidden rounded-xl border border-gray-200 bg-white shadow-md transition-shadow duration-300 hover:shadow-xl">
+      <img
+        src={props.image}
+        alt={props.name}
+        className="h-64 w-full object-cover"
+      />
+      <div className="p-4">
+        <h1 className="truncate text-lg font-bold text-gray-900">
+          {props.name}
+        </h1>
+        <div className="mt-2 flex items-center justify-between">
+          <h2 className="text-xl font-semibold text-emerald-600">
+            {props.price}
+          </h2>
+          <h2 className="rounded-full bg-amber-100 px-2.5 py-0.5 text-sm font-medium text-amber-800">
+            ⭐ {props.rating}
+          </h2>
+        </div>
+      </div>
     </div>
   );
 }
